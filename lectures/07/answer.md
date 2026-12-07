@@ -83,7 +83,7 @@ aws logs tail /aws/lambda/simplechat-chat --since 15m --region us-east-1nce 15m 
 
 <!-- 基礎・実装・発展1・発展2の順に進め、できたところまで書いて提出します。 -->
 
-- どこまで進んだか：基礎
+- どこまで進んだか：発展1
 - やったこと：AWS へのデプロイ結果と CloudWatch Logs をもとに、アプリの動作・公開範囲と権限・AWS リソース構成・月額推論コスト試算を整理した。
 - 基礎の記録（動作・公開範囲・構成・月額試算。実装・発展1・発展2 は下の欄に書きます）：
   - **動作**：CloudFront 経由でログイン後、「やほー」を送信し Amazon Nova Lite (`us.amazon.nova-lite-v1:0`, `us-east-1`) から正常な応答を確認。未認証での `POST /prod/chat` は `HTTP 401`（`Unauthorized`）で遮断。CloudWatch Logs では入力 4 tokens / 出力 31 tokens、Duration `3019.79 ms`（Init `353.63 ms`）、メモリ `91 MB / 128 MB` を確認。
